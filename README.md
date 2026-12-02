@@ -1,16 +1,48 @@
-## Hi there 👋
-
 <!--
-**wyxder/wyxder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MIT License
 
-Here are some ideas to get you started:
+Copyright (c) 2026 Xiaoye
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, 和 to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+ATTENTION:
+
+Source repository: <https://github.com/wyxpro>
 -->
+
+<p align="center">
+    <!-- https://github.com/kyechan99/capsule-render -->
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&&section=header&text=Hi%20There&fontSize=90&fontAlign=50&fontAlignY=30&desc=I%20am%20Xiaoye&descAlign=50&descSize=30&descAlignY=60&animation=twinkling" alt="Hi Girl" title="Hi There"/>
+</p>
+<p align="center">
+    <!-- https://github.com/DenverCoder1/readme-typing-svg -->
+    <img width="800" src="https://readme-typing-svg.demolab.com?font=Microsoft+YaHei&size=20&pause=1000&center=true&vCenter=true&random=false&width=600&lines=Welcome+to+my+GitHub+profile+page;%e6%ac%a2%e8%bf%8e%e6%9d%a5%e5%88%b0%e6%88%91%e7%9a%84+GitHub+%e4%b8%bb%e9%a1%b5" alt="Hello World" title="Hello World"/>
+
+
+<p align="center">
+    <!-- https://github.com/LelouchFR/skill-icons -->
+    <img width="800" src="https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,py,c,cpp,cs,java,go,rust,md,latex,mermaid&titles=true" alt="Skill Icons" title="Skill Icons">
+</p>
+<p align="center">
+    <!-- https://github.com/badges/shields --> 
+    <a href="https://github.com/wyxpro"><img src="https://img.shields.io/badge/GitHub-Xiaoye-blue?logo=github" alt="GitHub" title="GitHub" /></a>
+    <a href="https://gitee.com/xiaoye66"><img src="https://img.shields.io/badge/Gitee-Xiaoye-blue?logo=gitee" alt="Gitee" title="Gitee" /></a>   
+      <a href="https://space.bilibili.com/346710742?spm_id_from=333.1007.0.0"><img src="https://img.shields.io/badge/%e5%93%94%e5%93%a9%e5%93%94%e5%93%a9-%e6%88%91%e5%b0%b1%e6%98%af%e5%b0%8f%e5%ba%b7-pink?logo=bilibili" alt="哔哩哔哩" title="哔哩哔哩" /></a>
+    <a href="https://github.com/wyxpro"><img src="https://komarev.com/ghpvc/?username=Xiaoye&label=Profile+Views" alt="Profile Views" title="Profile Views" /></a>
+   
